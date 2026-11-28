@@ -2047,7 +2047,7 @@ ul {
     .hero {
         min-height: auto;
         padding: 120px 24px 60px;
-        background-image: url('../images/home.png');
+        background-image: url('../images/home.webp');
     }
     .hero-content {
         align-items: center;

@@ -4,7 +4,7 @@ const navbarHTMLContent = `
 <nav class="navbar">
     <div class="container">
         <a href="/" class="logo-wrapper">
-            <img src="images/logo.png" alt="GEETA Computer & Electronics Logo">
+            <img src="images/logo.webp" alt="GEETA Computer & Electronics Logo" width="649" height="310" fetchpriority="high" decoding="async">
         </a>
 
         <!-- Desktop Links -->

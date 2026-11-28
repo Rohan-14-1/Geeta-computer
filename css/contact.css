@@ -47,7 +47,7 @@ body > section:first-of-type {
    ============================================ */
 .contact {
     padding: 100px 24px;
-    background: linear-gradient(135deg, rgba(32, 48, 44, 0.85), rgba(72, 58, 52, 0.75)), url('../images/contact_bg.jpg') no-repeat center center/cover;
+    background: linear-gradient(135deg, rgba(32, 48, 44, 0.85), rgba(72, 58, 52, 0.75)), url('../images/contact_bg.webp') no-repeat center center/cover;
     background-attachment: fixed;
     color: var(--white);
     position: relative;
