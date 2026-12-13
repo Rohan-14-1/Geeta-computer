@@ -924,6 +924,18 @@ ul {
 }
 
 /* Original Brand Colors for Social Links */
+.social-link[aria-label="LinkedIn"] {
+    color: #0A66C2;
+    border-color: rgba(10, 102, 194, 0.4);
+    background: rgba(10, 102, 194, 0.08);
+}
+.social-link[aria-label="LinkedIn"]:hover {
+    background: #0A66C2;
+    color: #ffffff;
+    border-color: #0A66C2;
+    box-shadow: 0 4px 14px rgba(10, 102, 194, 0.4);
+}
+
 .social-link[aria-label="Facebook"] {
     color: #1877F2;
     border-color: rgba(24, 119, 242, 0.4);
